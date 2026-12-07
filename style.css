@@ -1,0 +1,173 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+    font-family:'poppins' sans-serif;
+}body{
+    background: rgb(10, 34, 58);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+.atm{
+    background:#1e3c72;
+    background: linear-gradient(to bottom, #0dd338, #0ccc36);
+    width:80%;
+    max-width: 400px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    overflow: hidden;
+    color: white;
+    padding: 30px;
+    position: relative;
+   
+}
+.atm:before{
+    content:'';
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 8px;
+    background: linear-gradient(to right, #fdbb2d, #b21f1f);
+}
+h2{
+    text-align: center;
+    margin-bottom: 25px;
+    color:#fff;
+    font-size: 28px;
+    text-shadow: 0 2px 5px rgba(0,0,0,0.3)
+}
+
+.input-group{
+    margin-bottom: 20px;
+
+}
+
+input{
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    background: rgba(255,255,255,0.1);
+    color: #000;
+    font-size: 18px;
+    margin-bottom: 15px;
+    text-align: center;
+    letter-spacing: 3px;
+    border: 2px solid rgba(255,255,255,0.2);
+    transition: all 0.3s
+}
+input:focus{
+    outline: none;
+    border-color: #fff;
+    background: #fff
+}
+button{
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    background: #000;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 15px;
+    transition: all 0.3s;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3)
+}
+
+button:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.4)
+}
+
+button:active{
+    transform: translateY(0)
+}
+#menu{
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255,255,255, 0.2);
+    color:#fff
+}
+#output{
+    background: #000;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    margin-top: 20px;
+    min-height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    font-weight: bold
+}
+
+.attempts{
+    text-align: center;
+    margin-top: 10px;
+    font-size: 18px;
+    color:#000
+}
+
+.success{
+    color: #fff;
+}
+
+.warning{
+    color:#ffc107
+}
+
+.error{
+    color:#f44336
+}
+
+.keypad{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-top: 20px
+}
+
+.keypad button{
+    background: rgba(255,255,255,0.1);
+    font-size:22px;
+    padding:15px;
+
+}
+.keypad button:hover{
+    background: #000
+}
+
+.transaction{
+    display: none;
+    margin-top: 20px;
+}
+
+.transaction input{
+    margin-bottom: 10px;
+}
+
+.transaction-buttons{
+    display: flex;
+    gap: 10px;
+}
+
+.transaction-buttons button{
+    flex: 1
+}
+
+.cancel-btn{
+    background: linear-gradient(to right, #757575, #424242)
+}
+
+.confirm-btn{
+    background: linear-gradient(to right, #13e925, #3de70a)
+}
+.login{
+    color:#000
+}

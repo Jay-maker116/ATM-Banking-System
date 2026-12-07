@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title></title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="atm">
+            <h2>NATIONAL BANK OF AFRICA</h2>
+            <h3>Welcome</h3>
+
+
+            <div id="login">
+                <div class="input-group">
+                    <input type="password" id="pin" placeholder="Enter PIN" maxlength="6"/>
+                    <div class="attempts">Attempts remaining:<span id="attempts">4</span></div>
+                </div>
+                <button onclick="login()">Login</button>
+
+                <div class="keypad">
+                    <button onclick="addToPin('1')">1</button>
+                    <button onclick="addToPin('2')">2</button>
+                    <button onclick="addToPin('3')">3</button>
+                    <button onclick="addToPin('4')">4</button>
+                    <button onclick="addToPin('5')">5</button>
+                    <button onclick="addToPin('6')">6</button>
+                    <button onclick="addToPin('7')">7</button>
+                    <button onclick="addToPin('8')">8</button>
+                    <button onclick="addToPin('9')">9</button>
+                    <button onclick="clearPin()">C</button>
+                    <button onclick="addToPin('0')">0</button>
+                    <button onclick="removeOnedigit('/')">/</button>
+            </div>
+        </div>
+
+        <div id="menu" style="display: none">
+            <button onclick="checkBalance()">check Balance</button>
+            <button onclick="showDeposit()">Deposit</button>
+            <button onclick="showWithdraw()">Withdraw</button>
+            <button onclick="cancelTransaction()">Cancel Transaction </button>
+            <button onclick="logout()">Logout</button>
+            <p id="output"></p>
+
+            <div id="deposit" class="transaction">
+                <input type="number" id="depositAmount" placeholder="Enter deposit amount">
+                <div class="transaction-button">
+                    <button class="cancel-btn" onclick="cancelTransaction()">Cancel</button>
+                    <button class="confirm-btn" onclick="deposit()">Confirm</button>
+                </div>
+            </div>
+
+            <div id="withdraw" class="transaction">
+                <input type="number" id="withdrawAmount" placeholder="Enter withdrawal amount" />
+                <div class="transaction-buttons">
+                    <button class="cancel-btn" onclick="cancelTransaction()">Cancel</button>
+                    <button class="confirm-btn" onclick="withdraw()">Confirm</button>
+                </div>
+            </div>
+        </div>
+        </div>
+   <script src="index.js"></script>
+    </body>
+</html>
